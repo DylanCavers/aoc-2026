@@ -11,7 +11,7 @@ fn main() {
         .expect("Day must be a number");
 
     match day {
+        1 => day01::run(),
         _ => panic!("Day not implemented"),
     }
 }
-
