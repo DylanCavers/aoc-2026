@@ -1,0 +1,17 @@
+mod days;
+mod util;
+
+use days::*;
+
+fn main() {
+    let args: Vec<String> = std::env::args().collect();
+    let day = args.get(1)
+        .expect("Usage: cargo run -- <day>")
+        .parse::<usize>()
+        .expect("Day must be a number");
+
+    match day {
+        _ => panic!("Day not implemented"),
+    }
+}
+
