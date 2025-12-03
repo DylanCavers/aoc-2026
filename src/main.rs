@@ -12,6 +12,7 @@ fn main() {
 
     match day {
         1 => day01::run(),
+        2 => day02::run(),
         _ => panic!("Day not implemented"),
     }
 }
