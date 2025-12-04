@@ -9,7 +9,7 @@ pub fn run() {
 
     // println!("{:#?}", ids);
 
-    println!("Day 1:");
+    println!("Day 2:");
     println!("  Part 1: {}", answer1);
     println!("  Part 2: {}", answer2);
 }
