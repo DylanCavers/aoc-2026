@@ -19,7 +19,7 @@ fn part1(grid: &Grid) -> i64 {
 fn part2(grid: &mut Grid) -> i64 {
     let mut total = 0;
     
-    while true {
+    loop {
         let removed = grid.remove_round();
         if removed == 0 {
             return total
@@ -27,8 +27,6 @@ fn part2(grid: &mut Grid) -> i64 {
             total += removed
         }
     }
-
-    total
 }
 
 struct Coord {
