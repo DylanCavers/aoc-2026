@@ -83,7 +83,7 @@ fn parse_input_2(input: &str) -> Vec<Equation> {
         let all_whitespace = matrix[..num_rows - 1].iter().all(|r| r[col] == ' ');
 
         if all_whitespace {
-            equations.push({Equation {numbers: cur_nums.clone(), operation: cur_op}});
+            equations.push(Equation {numbers: cur_nums.clone(), operation: cur_op});
             cur_nums = Vec::new();
         } else {
             if op_ch != ' ' {
@@ -103,7 +103,7 @@ fn parse_input_2(input: &str) -> Vec<Equation> {
             );
         }
     }
-    equations.push({Equation {numbers: cur_nums.clone(), operation: cur_op}});
+    equations.push(Equation {numbers: cur_nums.clone(), operation: cur_op});
 
     equations
 }

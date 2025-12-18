@@ -17,6 +17,12 @@ fn main() {
         4 => day04::run(),
         5 => day05::run(),
         6 => day06::run(),
+        7 => day07::run(),
+        8 => day08::run(),
+        9 => day09::run(),
+        10 => day10::run(),
+        11 => day11::run(),
+        12 => day12::run(),
         _ => panic!("Day not implemented"),
     }
 }
