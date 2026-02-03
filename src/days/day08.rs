@@ -13,7 +13,7 @@ pub fn run() {
     let answer2 = part2(&boxes);
 
     println!("Day 1:");
-    println!("  Part 1: {}", answer1);
+     println!("  Part 1: {}", answer1);
     println!("  Part 2: {}", answer2);
 }
 
